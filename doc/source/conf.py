@@ -9,7 +9,7 @@
 project = "LimboAI"
 copyright = "2023-present Serhii Snitsaruk and the LimboAI contributors"
 author = "Serhii Snitsaruk and the LimboAI contributors"
-release = "1.0"
+release = ""
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
